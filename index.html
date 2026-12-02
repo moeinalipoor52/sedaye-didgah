@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101923"><title>صدای دیدگاه‌ها</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="module" src="assets/app.js"></script>
+</head>
+<body>
+  <div class="wallpaper-slideshow" aria-hidden="true"><div class="wallpaper-slide wallpaper-khomeini"></div><div class="wallpaper-slide wallpaper-khamenei"></div><div class="wallpaper-slide wallpaper-mojtaba"></div></div>
+  <main class="page-shell" id="app">
+    <section class="gate-card" id="gate">
+      <div class="brand-mark">دیدگاه</div><p class="eyebrow">به درگاه دیدگاه‌ها خوش آمدید</p>
+      <h1>برای ورود، رمز عبور را وارد کنید</h1><p class="muted">پس از ورود می‌توانید موضوع موردنظر را انتخاب و دیدگاه خود را ثبت کنید.</p>
+      <form class="stack-form" id="gate-form"><label for="visitor-password">رمز عبور</label><input id="visitor-password" type="password" autocomplete="off" required><button class="button primary full" type="submit">ورود به سایت</button><p class="hint" id="gate-error" role="alert"></p></form>
+    </section>
+    <div id="site-content" hidden>
+      <header class="topbar"><a class="wordmark" href="index.html"><span class="mark-small">د</span><span>صدای دیدگاه‌ها</span></a><nav class="top-actions"><a href="#topics">موضوع‌ها</a><a href="#opinions">ثبت دیدگاه</a><a href="admin.html">پنل مدیریت</a></nav></header>
+      <section class="hero"><div class="hero-copy"><p class="eyebrow">گفت‌وگو با احترام</p><h1>دیدگاه خود را بنویسید؛<br><span>صدای شما خوانده می‌شود.</span></h1><p class="hero-description">موضوع موردنظر را انتخاب کنید و نظر، برداشت یا پرسش خود را با رعایت احترام برای مدیر سایت بفرستید.</p><a class="button primary" href="#opinions">ارسال دیدگاه <span aria-hidden="true">←</span></a></div><div class="hero-art" aria-hidden="true"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="quote-mark">”</div><div class="art-label">گفت‌وگو • نظر • پرسش</div></div></section>
+      <section class="section-block" id="topics"><div class="section-heading"><div><p class="eyebrow">بخش‌های سایت</p><h2>موضوع موردنظر را انتخاب کنید</h2></div><span class="section-note">برای ثبت دیدگاه، یکی از موضوع‌ها را برگزینید.</span></div>
+        <div class="topic-grid"><button class="topic-card" type="button" data-topic="آیت‌الله خامنه‌ای"><span class="topic-index">۰۱</span><span class="topic-title">آیت‌الله خامنه‌ای</span><span class="topic-desc">دیدگاه‌ها و پرسش‌های مرتبط</span><span class="topic-arrow">↙</span></button><button class="topic-card" type="button" data-topic="آیت‌الله خمینی"><span class="topic-index">۰۲</span><span class="topic-title">آیت‌الله خمینی</span><span class="topic-desc">دیدگاه‌ها و پرسش‌های مرتبط</span><span class="topic-arrow">↙</span></button><button class="topic-card" type="button" data-topic="مجتبی خامنه‌ای"><span class="topic-index">۰۳</span><span class="topic-title">مجتبی خامنه‌ای</span><span class="topic-desc">دیدگاه‌ها و پرسش‌های مرتبط</span><span class="topic-arrow">↙</span></button><div class="topic-card news-card"><span class="topic-index">۰۴</span><span class="topic-title">اخبار</span><span class="topic-desc">این بخش در حال آماده‌سازی است.</span><span class="coming-soon">به‌زودی</span></div></div>
+      </section>
+      <section class="opinion-section" id="opinions"><div class="opinion-intro"><p class="eyebrow">فرم ارسال پیام</p><h2>نظر و اعتقادات</h2><p>نام نمایشی و پیام‌تان را وارد کنید. پیام پس از ثبت، در پنل مدیریت ذخیره می‌شود. لازم نیست نام کامل یا اطلاعات شناسایی‌تان را بنویسید.</p><div class="privacy-note"><span class="privacy-dot"></span> پیام‌ها به‌صورت عمومی نمایش داده نمی‌شوند.</div></div>
+        <div class="form-panel"><form class="stack-form" id="message-form"><div class="field-row"><div class="field"><label for="name">نام نمایشی شما</label><input id="name" minlength="2" maxlength="60" placeholder="نام یا نام مستعار خود را وارد کنید" required></div><div class="field"><label for="topic">موضوع پیام</label><select id="topic"><option>عمومی</option><option>آیت‌الله خامنه‌ای</option><option>آیت‌الله خمینی</option><option>مجتبی خامنه‌ای</option></select></div></div><div class="field"><label for="message">نظر، اعتقاد یا پیام شما</label><textarea id="message" rows="6" minlength="5" maxlength="3000" placeholder="پیام خود را اینجا بنویسید..." required></textarea><div class="field-foot"><span>حداکثر ۳۰۰۰ نویسه</span><span>با احترام بنویسید</span></div></div><button class="button primary full" type="submit">ثبت و ارسال پیام ←</button><div id="form-status" aria-live="polite"></div></form></div>
+      </section><div class="bottom-bar"><span>از ثبت دیدگاه شما سپاسگزاریم.</span><a href="#topics">بازگشت به بالای صفحه ↑</a></div>
+    </div>
+  </main>
+  <footer class="site-footer"><span>فضایی برای ثبت دیدگاه‌ها و پیام‌ها</span><span class="image-credits">تصاویر: <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Ruhollah_Khomeini_By_Ali_Kaveh.jpg" target="_blank" rel="noopener">خمینی</a> · <a href="https://commons.wikimedia.org/wiki/File:Ali_Khamenei_14040323_(1)_(cropped).jpg" target="_blank" rel="noopener">خامنه‌ای</a> · <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Mojtaba_Khamenei.jpg" target="_blank" rel="noopener">مجتبی</a></span><span>© <span id="year"></span></span></footer>
+</body></html>
